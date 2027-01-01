@@ -1,25 +1,24 @@
 # Mindware Lab
 
-Mindware Lab builds applied cognitive training and readiness products based on the Trident-G theory of adaptive intelligence.
+**Applied cognitive and organisational intelligence**
 
-## What this organization is for
+Mindware Lab develops products and methods that help individuals and small teams think, learn, collaborate and adapt. It draws on Trident-G research into adaptive intelligence and forms part of the wider Kastel Futures enterprise.
 
-This organization is the public home for Mindware Lab's applied work: cognitive training, readiness workflows, research tooling, and product experiments that turn adaptive-intelligence theory into usable systems.
+## Two complementary areas
 
-The lab focuses on practical, human-supervised tools that help people train attention, reasoning, resilience, and decision quality without treating assessment or automation as a replacement for judgment.
+| Area | Focus |
+|---|---|
+| [IQ Mindware](https://www.iqmindware.com/) | Trident G, cognitive training, thinking strategies, coaching and transfer to everyday problem-solving |
+| [Synergy Work Intelligence](https://swi.kastelfutures.com/) | Human-led AI-supported teams, accountable workflows, skills development and organisational learning |
 
-## Repository scope
+The applications share an interest in human agency: combining abilities, mindware, people, tools and environments to pursue meaningful objectives.
 
-Public repositories in this organization may include:
+## Public resources
 
-- product prototypes and support tooling
-- research notes suitable for public release
-- evaluation and readiness methods
-- documentation for Trident-G-aligned cognitive-training workflows
-- reusable templates for safe, evidence-led product development
+- [IQ assessments](https://github.com/Mindware-Lab/iq-assessments) — see repository-specific scope and evidence.
+- [HRP Transfer Lab](https://github.com/HRP-Transfer-Lab) — scientific research and validation.
+- [Kastel Stack](https://github.com/Kastel-Stack) — related shared infrastructure.
+- [Kastel Futures](https://kastelfutures.com/) — portfolio vision.
+- [Earlier organisation description](../archive/profile-before-2027-01-01.md) — historical context.
 
-Private repositories may contain active implementation work, unpublished research material, operational details, or sensitive project context.
-
-## Principles
-
-Mindware Lab work should be understandable, evidence-led, privacy-conscious, and designed for human oversight. Public material should make clear what a repository does, what stage it is in, and how it relates to the wider Mindware Lab and Trident-G research programme.
+We distinguish theory, prototypes, evaluated interventions and released products. Claims must reflect the evidence. Research and commercial objectives remain distinct, and private operating data, unpublished records and sensitive user information are not public resources. Consult the individual repository's licence and stage of development.
